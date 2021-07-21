@@ -1,0 +1,5 @@
+The Ajit RISC Processor is based on 32-bit SparcV8 processor architecture with some extensions.
+
+1. Introduction
+2. Using Ajit
+3. ...
